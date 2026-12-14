@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darshanaurum34/darshanaurum34/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
+
+
 <!--
 **darshanaurum34/darshanaurum34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
